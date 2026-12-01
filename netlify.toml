@@ -1,0 +1,10 @@
+[build]
+  command = "unzip -o kinovitrina-ru-tmdb-addon.zip"
+  functions = "kinovitrina-tmdb/netlify/functions"
+  publish = "kinovitrina-tmdb/docs"
+
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/addon/:splat"
+  status = 200
+  force = true
